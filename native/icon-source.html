@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- アイコンの元（仮）。めくりカード2枚の間に、穴のあいたピックルボールのボール。描き出しは shots を作った試験と同じく puppeteer で #ic を 1024px で撮る -->
+<style>
+@font-face{font-family:Board;src:url(../fonts/bebas-neue.woff2)}
+body{margin:0}
+#ic{width:1024px;height:1024px;position:relative;overflow:hidden;background:#1f5b46}
+.num{font-family:Board;line-height:1}
+.card{position:absolute;border-radius:48px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff}
+svg.b{position:absolute}
+</style></head><body>
+<div id="ic">
+  <div class="card" style="left:70px;top:230px;width:380px;height:564px"><span class="num" style="font-size:500px;color:#1f5b46;padding-top:40px">1</span></div>
+  <div class="card" style="left:574px;top:230px;width:380px;height:564px"><span class="num" style="font-size:500px;color:#1f5b46;padding-top:40px">1</span></div>
+  <div style="position:absolute;left:0;right:0;top:507px;height:10px;background:#1f5b46"></div>
+  <svg class="b" viewBox="0 0 100 100" style="left:362px;top:362px;width:300px;height:300px;filter:drop-shadow(0 6px 10px #0003)">
+    <circle cx="50" cy="50" r="44" fill="#d7e84a"/>
+    <g fill="#9fb020">
+      <circle cx="50" cy="50" r="5"/>
+      <circle cx="50" cy="27" r="4.6"/><circle cx="50" cy="73" r="4.6"/>
+      <circle cx="30" cy="38" r="4.6"/><circle cx="70" cy="38" r="4.6"/>
+      <circle cx="30" cy="62" r="4.6"/><circle cx="70" cy="62" r="4.6"/>
+      <circle cx="33" cy="17" r="3.6"/><circle cx="67" cy="17" r="3.6"/>
+      <circle cx="33" cy="83" r="3.6"/><circle cx="67" cy="83" r="3.6"/>
+      <circle cx="13" cy="50" r="3.6"/><circle cx="87" cy="50" r="3.6"/>
+    </g>
+    <circle cx="50" cy="50" r="44" fill="none" stroke="#fff" stroke-width="4"/>
+  </svg>
+</div>
+</body></html>
